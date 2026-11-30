@@ -16,6 +16,9 @@
     <loc>https://carpentries.github.io/workbench-template-rmd/citation.html</loc>
   </url>
   <url>
+    <loc>https://carpentries.github.io/workbench-template-rmd/data_qc.html</loc>
+  </url>
+  <url>
     <loc>https://carpentries.github.io/workbench-template-rmd/images.html</loc>
   </url>
   <url>
@@ -37,6 +40,9 @@
     <loc>https://carpentries.github.io/workbench-template-rmd/instructor/citation.html</loc>
   </url>
   <url>
+    <loc>https://carpentries.github.io/workbench-template-rmd/instructor/data_qc.html</loc>
+  </url>
+  <url>
     <loc>https://carpentries.github.io/workbench-template-rmd/instructor/images.html</loc>
   </url>
   <url>
@@ -52,6 +58,12 @@
     <loc>https://carpentries.github.io/workbench-template-rmd/instructor/key-points.html</loc>
   </url>
   <url>
+    <loc>https://carpentries.github.io/workbench-template-rmd/instructor/mofa.html</loc>
+  </url>
+  <url>
+    <loc>https://carpentries.github.io/workbench-template-rmd/instructor/multiomics-data-integration.html</loc>
+  </url>
+  <url>
     <loc>https://carpentries.github.io/workbench-template-rmd/instructor/profiles.html</loc>
   </url>
   <url>
@@ -65,6 +77,12 @@
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-template-rmd/key-points.html</loc>
+  </url>
+  <url>
+    <loc>https://carpentries.github.io/workbench-template-rmd/mofa.html</loc>
+  </url>
+  <url>
+    <loc>https://carpentries.github.io/workbench-template-rmd/multiomics-data-integration.html</loc>
   </url>
   <url>
     <loc>https://carpentries.github.io/workbench-template-rmd/profiles.html</loc>
