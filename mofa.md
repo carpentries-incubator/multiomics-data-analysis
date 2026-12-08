@@ -48,7 +48,7 @@ library(tidyverse)
 ── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
 ✔ dplyr     1.2.1     ✔ readr     2.2.0
 ✔ forcats   1.0.1     ✔ stringr   1.6.0
-✔ ggplot2   4.0.4     ✔ tibble    3.3.1
+✔ ggplot2   4.0.5     ✔ tibble    3.3.1
 ✔ lubridate 1.9.5     ✔ tidyr     1.3.2
 ✔ purrr     1.2.2     
 ── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
@@ -606,8 +606,8 @@ gc()
 
 ``` output
           used (Mb) gc trigger  (Mb) max used  (Mb)
-Ncells 1631164 87.2    2973862 158.9  2973862 158.9
-Vcells 3905857 29.8    8388608  64.0  5638478  43.1
+Ncells 1542852 82.4    2744624 146.6  2744624 146.6
+Vcells 3737631 28.6    8388608  64.0  5154937  39.4
 ```
 
 # Feature Selection
@@ -1422,8 +1422,8 @@ gc()
 
 ``` output
           used (Mb) gc trigger  (Mb) max used  (Mb)
-Ncells 1694872 90.6    2973863 158.9  2973863 158.9
-Vcells 4016135 30.7    8388608  64.0  5638478  43.1
+Ncells 1606574 85.9    2744624 146.6  2744624 146.6
+Vcells 3847921 29.4    8388608  64.0  5154937  39.4
 ```
 
 # Feature Selection
