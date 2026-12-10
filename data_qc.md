@@ -26,9 +26,25 @@ has gone through these procedures.
 
 
 ``` r
-suppressPackageStartupMessages(library(tidyverse)) 
-suppressPackageStartupMessages(library(ggrepel))
-suppressPackageStartupMessages(library(pcaMethods))
+library(tidyverse) 
+```
+
+``` output
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.5     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+```
+
+``` r
+library(ggrepel)
+library(pcaMethods)
 ```
 
 ``` error
@@ -260,12 +276,38 @@ all(colnames(rna) == meta_rna$viallabel)
 ```
 
 Now that we have meaningful group identifiers for each sample, we will calculate 
-the [principal components](../learners/reference.md) of the expression counts. R 
-has several functions which calculate principal components, but we will use the `pcaMethods` package. There are many different methods to compute the principal components in the `pcaMethods` package. You can use the `listPcaMethods()` 
-function to list all of them. Here, we will used the `svd` method, which uses 
-[singular value decomposition](../learners/reference.md) to calculate the 
-principal components. We will also standardize the columns to make the mean 
-equal to zero and the standard deviation equal to one.
+the [principal components](../learners/reference.md) of the expression counts.  
+
+::::::::::::::::: challenge
+## Challenge 2: What is a principal component?
+For a more intuitive understanding of principal components, see
+[Principal Component Analysis Explained Visually](https://setosa.io/ev/principal-component-analysis/)
+
+1. 2D example  
+Move a data point in the plot at left and notice how the `x` and `y` lines
+beneath it change. Now notice how the `output from PCA plot`, `pc1`, and `pc2`
+lines at right change. What happens to the variance in the data as you move a 
+point?
+
+2. 3D example  
+Move the data cloud in the center plot around. Notice how the `pc1`, `pc2`, and 
+`pc3` lines at lower right change. What happens to the `pcs` as you move the 
+data cloud? What happens to the `pcs` in the rotating data cloud at right?
+Click the `show PCA` button to reveal the principal components.
+
+
+::: solution
+
+:::
+:::::::::::::::::
+
+R has several functions which calculate principal components, but we will use 
+the `pcaMethods` package. There are many different methods to compute the 
+principal components in the `pcaMethods` package. You can use the 
+`listPcaMethods()` function to list all of them. Here, we will used the `svd` 
+method, which uses [singular value decomposition](../learners/reference.md) to 
+calculate the principal components. We will also standardize the columns to make 
+the mean equal to zero and the standard deviation equal to one.
 
 
 ``` r
@@ -335,7 +377,7 @@ represents one rat's kidney expression value and is colored by sex and shaped by
 Note that PC1 accounts for 97% of the variance, which is high.
 
 ::: challenge
-## Challenge 2: What do you think about this plot?
+## Challenge 3: What do you think about this plot?
 
 Look at the PCA plot. What differences do you see between the sex and treatment 
 groups? Are there any odd points?

@@ -606,8 +606,8 @@ gc()
 
 ``` output
           used (Mb) gc trigger  (Mb) max used  (Mb)
-Ncells 1542852 82.4    2744624 146.6  2744624 146.6
-Vcells 3737631 28.6    8388608  64.0  5154937  39.4
+Ncells 1542853 82.4    2744552 146.6  2744552 146.6
+Vcells 3737633 28.6    8388608  64.0  5155522  39.4
 ```
 
 # Feature Selection
@@ -1422,8 +1422,8 @@ gc()
 
 ``` output
           used (Mb) gc trigger  (Mb) max used  (Mb)
-Ncells 1606574 85.9    2744624 146.6  2744624 146.6
-Vcells 3847921 29.4    8388608  64.0  5154937  39.4
+Ncells 1606575 85.9    2744552 146.6  2744552 146.6
+Vcells 3847923 29.4    8388608  64.0  5155522  39.4
 ```
 
 # Feature Selection
